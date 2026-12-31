@@ -1,0 +1,14 @@
+{
+  "name": "ITKamianets.Engine.Street",
+  "rootNamespace": "ITKamianets.Engine.Street",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,22 @@
+{
+  "name": "com.itkamianets.3d-unity-street",
+  "version": "0.1.0",
+  "displayName": "Unity Street",
+  "description": "A street around a building: houses, trees, cars and lamps as light models, lawns with grass and thin snow, rain and snow, sun and lamps that follow the clock, haze at the end of the street, and the editor kit that builds it.",
+  "unity": "6000.7",
+  "dependencies": {
+    "com.itkamianets.3d-unity-graybox": "0.2.0",
+    "com.unity.cloud.gltfast": "6.21.0",
+    "com.unity.render-pipelines.universal": "17.7.0"
+  },
+  "keywords": [
+    "street",
+    "weather",
+    "environment",
+    "simulator",
+    "engine"
+  ],
+  "author": {
+    "name": "IT Kamianets"
+  }
+}

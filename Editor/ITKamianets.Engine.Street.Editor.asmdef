@@ -1,0 +1,22 @@
+{
+  "name": "ITKamianets.Engine.Street.Editor",
+  "rootNamespace": "ITKamianets.Engine.Street.EditorTools",
+  "references": [
+    "ITKamianets.Engine.Street",
+    "ITKamianets.Engine.Graybox",
+    "ITKamianets.Engine.Graybox.Editor",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
